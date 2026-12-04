@@ -594,7 +594,12 @@
   background: transparent;
   border: 0;
   outline: 0;
+  color: #173b51;
   font-size: 16px;
+}
+
+.keyword-input-wrap input::placeholder {
+  color: #7f9aa6;
 }
 
 .keyword-input-wrap button {
