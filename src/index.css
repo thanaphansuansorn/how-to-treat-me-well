@@ -737,8 +737,8 @@
 }
 
 .result-character.guide-character-corner {
-  float: right;
-  margin: 0 0 20px 22px;
+  display: block;
+  margin: 0 auto 20px;
 }
 
 .guide-heading p {
@@ -1050,7 +1050,7 @@
   }
 
   .result-character.guide-character-corner {
-    margin: 0 0 14px 16px;
+    margin: 0 auto 14px;
     width: 190px !important;
     height: 204px !important;
   }
@@ -1144,6 +1144,31 @@
 
 .character-asset-entrance {
   animation: character-pop-in 520ms cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+
+@keyframes character-announce {
+  0% {
+    opacity: 0;
+    transform: translateY(60px) scale(0.4) rotate(-14deg);
+  }
+  45% {
+    opacity: 1;
+    transform: translateY(-20px) scale(1.14) rotate(8deg);
+  }
+  65% {
+    transform: translateY(6px) scale(0.96) rotate(-5deg);
+  }
+  82% {
+    transform: translateY(-6px) scale(1.04) rotate(3deg);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1) rotate(0deg);
+  }
+}
+
+.guide-character-corner .character-asset-entrance {
+  animation: character-announce 950ms cubic-bezier(0.25, 1.6, 0.4, 1) both;
 }
 
 .character-asset-fallback {
