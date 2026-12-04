@@ -34,10 +34,19 @@
   min-height: 100vh;
   overflow: hidden;
   background-color: #c3ecf1;
+}
+
+.app-shell::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: -50px;
+  pointer-events: none;
   background-image: url("/background.jpg");
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
+  filter: blur(28px);
 }
 
 .app-shell::before {
