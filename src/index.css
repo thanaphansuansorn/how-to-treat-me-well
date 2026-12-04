@@ -40,13 +40,32 @@
   content: "";
   position: absolute;
   z-index: -1;
-  inset: -50px;
+  inset: -90px;
   pointer-events: none;
   background-image: url("/background.jpg");
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
   filter: blur(28px);
+  animation: drifting-clouds 42s ease-in-out infinite alternate;
+}
+
+@keyframes drifting-clouds {
+  0% {
+    transform: translate(-2.5%, -1.5%) scale(1.06);
+  }
+  50% {
+    transform: translate(2%, 2%) scale(1.1);
+  }
+  100% {
+    transform: translate(-1.5%, 2.5%) scale(1.06);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .app-shell::after {
+    animation: none;
+  }
 }
 
 .app-shell::before {
