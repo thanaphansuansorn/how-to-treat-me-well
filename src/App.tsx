@@ -304,9 +304,9 @@ function App() {
                 alt={`คาแรกเตอร์ของคุณในอารมณ์ ${MOOD_LABEL[mood]}`}
                 bounce
                 className="result-character guide-character-corner"
-                height={257}
+                height={330}
                 src={publicAsset(`characters/${mood}.png`)}
-                width={240}
+                width={308}
               />
               <div className="guide-heading">
                 <p>THE SHORT &amp; HONEST GUIDE</p>
@@ -369,9 +369,9 @@ function App() {
                 className="result-character story-character"
                 entrance={false}
                 floating={false}
-                height={190}
+                height={240}
                 src={publicAsset(`characters/${mood}.png`)}
-                width={176}
+                width={222}
               />
               <h2 className="story-heading">
                 <img alt="How to" className="story-heading-img" src={publicAsset("heading/how-to.png")} />
