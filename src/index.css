@@ -1362,6 +1362,14 @@
   font-size: 13px;
 }
 
+.story-signature {
+  margin: 4px 0 0;
+  color: rgba(23, 59, 81, 0.55);
+  font-family: "Playpen Sans Thai", sans-serif;
+  font-size: 10px;
+  font-style: italic;
+}
+
 .story-hint {
   max-width: 320px;
   margin: 0;

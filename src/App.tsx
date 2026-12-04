@@ -393,6 +393,7 @@ function App() {
                 ))}
               </div>
               <p className="story-footer">คู่มือดูแลกัน ♡</p>
+              <p className="story-signature">by Thanaphan Suansorn</p>
             </div>
             <p className="story-hint">แคปหน้าจอตรงนี้เพื่อบันทึกเป็นรูป แล้วแชร์ขึ้น IG Story ได้เลย</p>
           </div>
